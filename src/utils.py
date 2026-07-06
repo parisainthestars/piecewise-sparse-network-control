@@ -1,5 +1,5 @@
 """
-Script containing utility functions for the main notebook. Made by Ines Marques and Pablo Bakker.
+Script containing utility functions for the main notebook. Made by Parisa Mohammadi.
 """
 
 # Importing libraries
